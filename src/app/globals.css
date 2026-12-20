@@ -1,26 +1,242 @@
 @import "tailwindcss";
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --bg-ivory: #fffcf5;
+  --bg-sand: #f8f1e5;
+  --gold-primary: #b69a63;
+  --gold-secondary: #d8c6a0;
+  --text-body: #514633;
+  --text-dark: #342d23;
+  --soft-green: #a5b49a;
 }
 
 @theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+  --color-background: var(--bg-ivory);
+  --color-foreground: var(--text-body);
+  --font-sans: var(--font-sans);
+  --font-serif: var(--font-serif);
+  --font-display: var(--font-display);
+  --font-arabic: var(--font-arabic);
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
+html,
+body {
+  background-color: #fffcf5;
+  color: #514633;
+  overflow-x: hidden;
+  max-width: 100vw;
+  color-scheme: light;
+}
+
+/* Lightweight 2D Keyframe Animations */
+@keyframes gentle-swing {
+  0%,
+  100% {
+    transform: rotate(-3.5deg);
+  }
+  50% {
+    transform: rotate(3.5deg);
   }
 }
 
-body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+@keyframes float-slow {
+  0%,
+  100% {
+    transform: translateY(0px) rotate(0deg);
+  }
+  50% {
+    transform: translateY(-10px) rotate(2deg);
+  }
+}
+
+@keyframes drift-pattern {
+  0% {
+    transform: translate3d(0, 0, 0);
+  }
+  50% {
+    transform: translate3d(-28px, -20px, 0);
+  }
+  100% {
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+@keyframes cloud-drift {
+  0% {
+    transform: translate3d(-8vw, 0, 0);
+  }
+  50% {
+    transform: translate3d(8vw, -6px, 0);
+  }
+  100% {
+    transform: translate3d(-8vw, 0, 0);
+  }
+}
+
+@keyframes sparkle-pulse {
+  0%,
+  100% {
+    opacity: 0.2;
+    transform: scale(0.75) rotate(0deg);
+  }
+  50% {
+    opacity: 0.95;
+    transform: scale(1.25) rotate(25deg);
+  }
+}
+
+@keyframes moon-glow {
+  0%,
+  100% {
+    filter: drop-shadow(0 0 8px rgba(182, 154, 99, 0.35));
+    transform: translateY(0px);
+  }
+  50% {
+    filter: drop-shadow(0 0 18px rgba(182, 154, 99, 0.65));
+    transform: translateY(-8px);
+  }
+}
+
+@keyframes petal-fall {
+  0% {
+    transform: translate3d(0, -12vh, 0) rotate(0deg);
+    opacity: 0;
+  }
+  12% {
+    opacity: 0.78;
+  }
+  50% {
+    transform: translate3d(36px, 46vh, 0) rotate(160deg);
+    opacity: 0.7;
+  }
+  88% {
+    opacity: 0.55;
+  }
+  100% {
+    transform: translate3d(-18px, 108vh, 0) rotate(320deg);
+    opacity: 0;
+  }
+}
+
+@keyframes petal-rise {
+  0% {
+    transform: translate3d(0, 105vh, 0) rotate(0deg) scale(0.8);
+    opacity: 0;
+  }
+  15% {
+    opacity: 0.6;
+  }
+  55% {
+    transform: translate3d(-26px, 50vh, 0) rotate(-140deg) scale(1);
+    opacity: 0.55;
+  }
+  85% {
+    opacity: 0.35;
+  }
+  100% {
+    transform: translate3d(22px, -10vh, 0) rotate(-260deg) scale(0.85);
+    opacity: 0;
+  }
+}
+
+@keyframes bird-flap {
+  0%,
+  100% {
+    transform: scaleY(1) translateY(0px);
+  }
+  50% {
+    transform: scaleY(-0.65) translateY(2px);
+  }
+}
+
+@keyframes gold-sweep {
+  0% {
+    transform: translateX(-120%) skewX(-18deg);
+  }
+  100% {
+    transform: translateX(220%) skewX(-18deg);
+  }
+}
+
+@keyframes eq-bar {
+  0%,
+  100% {
+    transform: scaleY(0.35);
+  }
+  50% {
+    transform: scaleY(1);
+  }
+}
+
+.animate-gentle-swing {
+  transform-origin: top center;
+  animation: gentle-swing 5s ease-in-out infinite;
+}
+
+.animate-gentle-swing-delayed {
+  transform-origin: top center;
+  animation: gentle-swing 6s ease-in-out 1.1s infinite;
+}
+
+.animate-float-slow {
+  animation: float-slow 6s ease-in-out infinite;
+}
+
+.animate-drift-pattern {
+  animation: drift-pattern 36s ease-in-out infinite;
+}
+
+.animate-cloud-drift {
+  animation: cloud-drift 42s ease-in-out infinite;
+}
+
+.animate-sparkle {
+  animation: sparkle-pulse 3.2s ease-in-out infinite;
+}
+
+.animate-moon-glow {
+  animation: moon-glow 5.5s ease-in-out infinite;
+}
+
+.animate-petal-fall {
+  animation: petal-fall linear infinite;
+}
+
+.animate-petal-rise {
+  animation: petal-rise linear infinite;
+}
+
+.animate-bird-flap {
+  transform-origin: center;
+  animation: bird-flap 0.42s ease-in-out infinite;
+}
+
+.animate-gold-sweep {
+  animation: gold-sweep 3.2s ease-in-out infinite;
+}
+
+.animate-eq-bar {
+  transform-origin: bottom;
+  animation: eq-bar 0.75s ease-in-out infinite;
+}
+
+.text-gold-glow {
+  text-shadow: 0 2px 18px rgba(182, 154, 99, 0.28);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-gentle-swing,
+  .animate-gentle-swing-delayed,
+  .animate-float-slow,
+  .animate-drift-pattern,
+  .animate-cloud-drift,
+  .animate-sparkle,
+  .animate-moon-glow,
+  .animate-petal-fall,
+  .animate-petal-rise,
+  .animate-bird-flap,
+  .animate-gold-sweep,
+  .animate-eq-bar {
+    animation: none !important;
+  }
 }
