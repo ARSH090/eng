@@ -37,11 +37,11 @@ const amiri = Amiri({
 });
 
 export const metadata: Metadata = {
-  title: "Kaynat Parveen & Zeeshan Hasan Khan | Engagement Invitation",
+  title: "Kaynat Parveen & Zeeshan Khan | Engagement Invitation",
   description:
-    "With the blessings of Allah, you are cordially invited to the Islamic Engagement Ceremony (Mangni) of Kaynat Parveen & Zeeshan Hasan Khan on Sunday, 10 January 2027 at 1:00 PM, Surmila International, Asansol.",
+    "With the blessings of Allah, you are cordially invited to the Islamic Engagement Ceremony (Mangni) of Kaynat Parveen & Zeeshan Khan on Sunday, 10 January 2027 at 1:00 PM, Surmila International, Asansol.",
   openGraph: {
-    title: "Kaynat Parveen & Zeeshan Hasan Khan — Engagement Invitation",
+    title: "Kaynat Parveen & Zeeshan Khan — Engagement Invitation",
     description:
       "Sunday, 10 January 2027 | 1:00 PM • Surmila International, Sripur More, NH19, Ningha, Asansol, West Bengal.",
     type: "website",

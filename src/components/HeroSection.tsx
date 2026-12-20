@@ -261,7 +261,7 @@ export function HeroSection({ isRevealed = true }: { isRevealed?: boolean }) {
 
             <h2 className="text-gold-glow">
               <LetterReveal
-                text="ZEESHAN HASAN KHAN"
+                text="ZEESHAN KHAN"
                 baseDelay={1.0}
                 isRevealed={isRevealed}
                 className="font-[family-name:var(--font-serif)] text-2xl sm:text-4xl md:text-[42px] font-semibold tracking-[0.04em] text-[#342D23] leading-tight"

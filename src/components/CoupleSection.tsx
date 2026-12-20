@@ -102,7 +102,7 @@ export function CoupleSection() {
             transition={{ duration: 0.7, delay: 0.1 }}
             className="font-[family-name:var(--font-serif)] text-2xl sm:text-4xl font-semibold tracking-wide text-[#342D23]"
           >
-            Zeeshan Hasan Khan
+            Zeeshan Khan
           </motion.p>
         </div>
 

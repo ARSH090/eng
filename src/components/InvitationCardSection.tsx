@@ -178,7 +178,7 @@ export function InvitationCardSection() {
             <div className="relative overflow-hidden rounded-xl border border-[#B69A63]/60">
               <Image
                 src="/invitation-card.jpg"
-                alt="Luxury Islamic Engagement Invitation Card for Kaynat Parveen and Zeeshan Hasan Khan"
+                alt="Luxury Islamic Engagement Invitation Card for Kaynat Parveen and Zeeshan Khan"
                 width={1200}
                 height={1500}
                 priority

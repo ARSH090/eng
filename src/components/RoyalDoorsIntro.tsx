@@ -407,7 +407,7 @@ export function RoyalDoorsIntro({ onOpened }: RoyalDoorsIntroProps) {
                   </h1>
 
                   <p className="relative z-10 mt-2 font-[family-name:var(--font-serif)] italic text-base sm:text-lg text-[#514633]">
-                    Kaynat Parveen &amp; Zeeshan Hasan Khan
+                    Kaynat Parveen &amp; Zeeshan Khan
                   </p>
 
                   <div className="relative z-10 mt-6">

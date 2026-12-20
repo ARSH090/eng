@@ -122,7 +122,7 @@ export function FinalSection() {
               The Families of
             </p>
             <p className="text-gold-glow font-[family-name:var(--font-serif)] text-2xl sm:text-3xl font-semibold text-[#342D23]">
-              Kaynat Parveen &amp; Zeeshan Hasan Khan
+              Kaynat Parveen &amp; Zeeshan Khan
             </p>
           </div>
         </motion.div>

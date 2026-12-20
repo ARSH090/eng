@@ -14,7 +14,7 @@ const EVENT_ROWS = [
   {
     icon: UserCheck,
     label: "Groom",
-    value: "Zeeshan Hasan Khan",
+    value: "Zeeshan Khan",
   },
   {
     icon: Calendar,
